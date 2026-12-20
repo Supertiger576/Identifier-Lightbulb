@@ -1,2 +1,2 @@
-# The-Sun
-A hardware project making the Sun from Oneshot.
+# Identifier Lightbulb
+A hardware project making a custom lightbulb that only turns on with a fingerprint sensor.  Lightbulb design based on the OneShot Sun.
